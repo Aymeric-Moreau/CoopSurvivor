@@ -1,0 +1,64 @@
+# =============== #
+#   Unity / C#    #
+# =============== #
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Bb]undle/
+[Bb]undles/
+UserSettings/
+sysinfo.txt
+
+# Cache du Package Manager
+[Aa]rtifacts/
+[Bb]ee/
+[Bb]urstCache/
+
+# Visual Studio / Rider / VSCode
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Collaborate
+.collab/
+
+# Crashlytics / Analytics
+crashlytics-build.properties
+
+# Unity Cloud / PlasticSCM
+.plastic/
+PlasticSCM/
+
+# Builds mobiles
+*.apk
+*.aab
+*.ipa
+*.xcodeproj
+*.xcworkspace
+Podfile.lock
+Pods/
+
+# Textures et données générées
+*.unitypackage
+
+# =============== #
+#   OS Files      #
+# =============== #
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
